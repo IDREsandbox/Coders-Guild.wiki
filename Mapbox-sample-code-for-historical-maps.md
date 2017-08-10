@@ -1,4 +1,4 @@
-'''
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -159,4 +159,4 @@ map.on('load', function() {
 </body>
 </html>	
 
-'''
+```
